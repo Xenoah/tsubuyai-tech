@@ -20,7 +20,7 @@
       "url": "https://github.com/xai-org/x-algorithm/commit/c0101e4d732a6dd950a7eddcb428405a01565365",
       "type": "primary",
       "checkedAt": "2026-12-08T14:05:00+09:00",
-      "locator": "コミットc0101e4の home-mixer/params/param.rs で、EnableNonNsfwConsumerSoftNsfwFilterとEnableOrganicSameAuthorAdFilterの既定値がfalseからtrueに変わったことを確認",
+      "locator": "コミットc0101e4の home-mixer/params/param.rs で、2つのフィルタの既定値がfalseからtrueに変わったことを確認",
       "supports": "フォロー外のソフトNSFW投稿をNSFWをあまり見ない人のおすすめから外すフィルタと、同じ著者の通常投稿がある場合にその著者の広告を外すフィルタが、公開コード上で既定で有効になった"
     }
   ],
