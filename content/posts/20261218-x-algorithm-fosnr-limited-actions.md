@@ -33,12 +33,13 @@
     "positiveReason": "操作制限の削除と重みの数値変更をコミットの差分で直接確認できた",
     "rights": "original-summary-no-media",
     "checks": {
-      "sourceOpened": true,
-      "datesChecked": true,
-      "numbersChecked": true,
-      "entitiesChecked": true,
-      "uncertaintyStated": true,
-      "originalWording": true
+      "primaryRead": true,
+      "dateChecked": true,
+      "claimsSupported": true,
+      "notMisleading": true,
+      "noNegativeFocus": true,
+      "rightsChecked": true,
+      "rulesRead": true
     },
     "limitation": "リポジトリの既定値と本番の設定は別物でありうるため、本番で有効化されているかは公開コードからは確認できない"
   },
