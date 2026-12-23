@@ -6,6 +6,7 @@
   "author": "radar",
   "category": "radar",
   "headline": "許可ギャンブルのフォロー外投稿を、避けたい人のおすすめから外すフィルタが入った",
+  "annotation": null,
   "sourceDate": "2026-12-23",
   "eventDate": "2026-12-23",
   "tags": ["X", "おすすめアルゴリズム", "オープンソース", "セーフティ"],
@@ -14,6 +15,7 @@
   "publishedAt": "2026-12-23T13:37:00+09:00",
   "sources": [
     {
+      "id": "primary",
       "publisher": "xAI",
       "url": "https://github.com/xai-org/x-algorithm/commit/7e15606a396122627075f34345461fa9090c8ac2",
       "type": "primary",
@@ -23,22 +25,21 @@
     }
   ],
   "review": {
+    "reviewer": "Muse / Xアルゴ速報 監視セッション",
+    "reviewedAt": "2026-12-23T13:37:00+09:00",
     "policyHash": "7391499c020a6239ad111d906ea5e79f1f69e6f25fecb04f592a5982a2f67c8f",
     "agentRuleHash": "8b90fe7c50697ba41bd5c6221a8ca6cfd005d6ef930e4cccfe81127df8ae649a",
     "evidenceScope": "primary-statement",
     "positiveReason": "ギャンブルフィルタの実装と対象55アカウント、検索クエリ上限の数値変更をコミット差分で直接確認できた",
     "rights": "original-summary-no-media",
     "checks": {
-      "primarySourceOpened": true,
-      "sourceDateVerified": true,
-      "headlineMatchesEvidence": true,
-      "noUnsupportedClaims": true,
-      "noMediaReuse": true,
-      "attributionComplete": true,
-      "rightsStatementPresent": true,
-      "duplicateChecked": true,
-      "authorCategoryPresent": true,
-      "linkChecked": true
+      "primaryRead": true,
+      "dateChecked": true,
+      "claimsSupported": true,
+      "notMisleading": true,
+      "noNegativeFocus": true,
+      "rightsChecked": true,
+      "rulesRead": true
     },
     "limitation": "リポジトリの既定値と本番の設定は別物でありうるため、本番で有効化されているかは公開コードからは確認できない"
   },
