@@ -1,3 +1,5 @@
+# 返信スパム判定の下限がフォロワー10万人から7万5千人へ下がった
+
 ```json
 {
   "id": "20261224-x-algorithm-reply-spam-threshold",
