@@ -27,7 +27,7 @@
   "review": {
     "reviewer": "Muse / Xアルゴ速報 監視セッション",
     "reviewedAt": "2026-12-24T19:48:00+09:00",
-    "policyHash": "7391499c020a6239ad11d906ea5e79f1f69e6f25fecb04f592a5982a2f67c8f",
+    "policyHash": "7391499c020a6239ad111d906ea5e79f1f69e6f25fecb04f592a5982a2f67c8f",
     "agentRuleHash": "8b90fe7c50697ba41bd5c6221a8ca6cfd005d6ef930e4cccfe81127df8ae649a",
     "evidenceScope": "primary-statement",
     "positiveReason": "返信スパム閾値とdeluxe推論の下限をコミットの差分で直接確認できた",
